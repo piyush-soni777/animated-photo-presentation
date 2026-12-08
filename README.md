@@ -6,8 +6,8 @@ blinks, follows your cursor with its eyes, and its hair blows in the wind, stran
 Plain HTML + CSS + JavaScript on a `<canvas>`. No libraries, no build step, no install, no
 server, and **your photo never leaves your computer**.
 
-Follow [@pranjal.samaiya](https://www.instagram.com/pranjal.samaiya/) on Instagram for more builds like this.
-Original project by [@aiwithaarzoo](https://github.com/aiwithaarzoo/animated-ASCII-portrait).
+Follow [@piyush_soni777](https://www.instagram.com/piyush_soni777) on Instagram for more builds like this.
+
 
 ---
 
@@ -132,6 +132,7 @@ In `animated-ascii.js` you can also change:
 4. Every frame, each character gets small offsets for breathing, hair, cursor and ripples; eye
    characters are swapped to move the pupils and close the lids.
 
-## License
 
-[MIT](LICENSE): free to use, change and share.
+
+
+   made by piyush soni 
